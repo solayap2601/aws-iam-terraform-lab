@@ -1,0 +1,7 @@
+aws_region                = "us-east-1"
+project_tag               = "cmtr-g40pyt8i"
+s3_bucket_name            = "cmtr-g40pyt8i-bucket-1760497971"
+iam_group_name            = "cmtr-g40pyt8i-iam-group"
+iam_policy_name           = "cmtr-g40pyt8i-iam-policy"
+iam_role_name             = "cmtr-g40pyt8i-iam-role"
+iam_instance_profile_name = "cmtr-g40pyt8i-iam-instance-profile"
